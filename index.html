@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathieu Rodriguez--Crouzille — Finance, affaires publiques & gouvernance européenne</title>
+  <meta name="description" content="Étudiant à l'EM Normandie et à Sciences Po Grenoble : finance, affaires publiques et gouvernance européenne. Parcours, compétences, mémoire et engagements.">
+  <meta name="author" content="Mathieu Rodriguez--Crouzille">
+  <meta name="theme-color" content="#0b1630">
+
+  <!-- Adresse du site, référencement et aperçu lors d'un partage (LinkedIn, messageries) -->
+  <link rel="canonical" href="https://mathieurodriguezcrouzille.github.io/">
+  <link rel="alternate" hreflang="fr" href="https://mathieurodriguezcrouzille.github.io/?lang=fr">
+  <link rel="alternate" hreflang="en" href="https://mathieurodriguezcrouzille.github.io/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mathieurodriguezcrouzille.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://mathieurodriguezcrouzille.github.io/">
+  <meta property="og:site_name" content="Mathieu Rodriguez--Crouzille">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Mathieu Rodriguez--Crouzille — Penser autrement. Construire autrement.">
+  <meta property="og:description" content="Finance · Affaires publiques · Gouvernance européenne. EM Normandie & Sciences Po Grenoble.">
+  <meta property="og:image" content="https://mathieurodriguezcrouzille.github.io/assets/photo-carre.jpg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Portrait de Mathieu Rodriguez--Crouzille">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1630'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='26' fill='%23ff5b2e'%3EMRC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip"></a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Accueil">
+        <span class="mono" id="mono"></span>
+        <span class="brand-name" id="brand"></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation"></nav>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span class="sr" data-i18n="menu"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-name" id="name"></h1>
+          <p class="tagline" id="tagline"></p>
+          <p class="headline" id="headline"></p>
+          <p class="intro" id="intro"></p>
+          <div class="actions" id="actions"></div>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-frame" aria-hidden="true"></div>
+          <img id="photo" alt="" width="800" height="1000">
+          <figcaption class="portrait-tag" id="location"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="figures" aria-label="Chiffres clés">
+      <div class="wrap figures-inner" id="figures"></div>
+    </section>
+
+    <div class="wrap content">
+      <section id="about" class="block">
+        <h2 class="section-title" data-n="01" data-i18n="about"></h2>
+        <div class="prose" id="about-body"></div>
+      </section>
+
+      <section id="strengths" class="block">
+        <h2 class="section-title" data-n="02" data-i18n="strengths"></h2>
+        <div class="cards cards-4" id="strengths-body"></div>
+      </section>
+
+      <section id="ikigai" class="block">
+        <h2 class="section-title" data-n="03" data-i18n="ikigai"></h2>
+        <p class="lead" data-i18n="ikigaiLead"></p>
+        <div class="ikigai" id="ikigai-body"></div>
+      </section>
+
+      <section id="skills" class="block">
+        <h2 class="section-title" data-n="04" data-i18n="skills"></h2>
+        <div class="skills" id="skills-body"></div>
+      </section>
+
+      <section id="experience" class="block">
+        <div class="block-head">
+          <h2 class="section-title" data-n="05" data-i18n="experience"></h2>
+          <button type="button" class="toggle-all" data-target="experience-body"></button>
+        </div>
+        <div class="timeline" id="experience-body"></div>
+      </section>
+
+      <section id="education" class="block">
+        <h2 class="section-title" data-n="06" data-i18n="education"></h2>
+        <div class="timeline" id="education-body"></div>
+      </section>
+
+      <!-- id en français pour un lien de partage lisible : votre-site/#memoire -->
+      <section id="memoire" class="block">
+        <h2 class="section-title" data-n="07" data-i18n="thesis"></h2>
+        <div id="thesis-body"></div>
+      </section>
+
+      <section id="involvement" class="block">
+        <h2 class="section-title" data-n="08" data-i18n="involvement"></h2>
+        <div class="cards cards-2" id="involvement-body"></div>
+        <div class="inv-past" id="involvement-past"></div>
+      </section>
+
+      <section id="more" class="block">
+        <h2 class="section-title" data-n="09" data-i18n="more"></h2>
+        <div class="more">
+          <div>
+            <h3 class="sub" data-i18n="languages"></h3>
+            <ul class="langs" id="languages-body"></ul>
+          </div>
+          <div>
+            <h3 class="sub" data-i18n="interests"></h3>
+            <ul class="langs" id="interests-body"></ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="contact-kicker" data-i18n="contact"></p>
+          <h2 class="contact-title" data-i18n="contactTitle"></h2>
+          <p class="contact-text" data-i18n="contactText"></p>
+        </div>
+        <div class="actions" id="contact-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner" id="footer"></div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
