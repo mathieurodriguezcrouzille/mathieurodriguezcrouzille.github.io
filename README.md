@@ -8,7 +8,7 @@ Site statique bilingue (FR / EN), sans dépendance ni outil de compilation.
 |---|---|
 | `content.js` | **Tout le contenu du site.** C'est le seul fichier à modifier au quotidien. |
 | `index.html` | Squelette de la page (n'a pas besoin d'être modifié). |
-| `styles.css` | Mise en forme. La couleur principale se règle avec `--accent`. |
+| `styles.css` | Mise en forme. Couleurs des pavillons : `--flag-blue`, `--flag-red`, `--flag-yellow` ; bleu marine : `--marine`. |
 | `script.js` | Affichage, changement de langue, encadrés déroulants. |
 | `documents/` | Fichiers PDF : mémoire et CV. |
 | `assets/` | `photo.jpg` (portrait 4:5) et `photo-carre.jpg` (aperçu de partage). |
@@ -24,6 +24,10 @@ title: { fr: "Analyste financier", en: "Financial Analyst" }
 - **Ajouter une expérience** : copier un bloc `{ ... }` de la liste `experience` et le placer en tête (ordre du plus récent au plus ancien).
 - **Poste actuel** : `end: null` affiche « Aujourd'hui » / « Present ».
 - **Dates** : format `"AAAA-MM"`, par exemple `"2025-09"`.
+- **Double cursus** (`masters`) : les deux masters affichés en grand.
+- **Frise** (`timeline`) : une ligne par établissement, plusieurs périodes possibles par ligne (ex. TalTech par-dessus l'EM Normandie). `note: true` place le libellé sous la barre. Couleurs : `navy`, `orange`, `taltech`.
+- **Formation** : la liste `details` de chaque formation s'affiche quand on déplie l'encadré.
+- **Secteurs explorés** (`sectors`) : le lien « Voir l'expérience » ouvre l'expérience dont l'entreprise porte le même nom (`org`).
 - **Masquer une section** : `thesis: null`, `ikigai: null` ou `involvement: []`.
 
 ## Liens directs par langue
