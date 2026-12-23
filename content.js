@@ -28,8 +28,8 @@ window.SITE = {
     phoneIntl: "+33695471197",
     linkedin: "https://www.linkedin.com/in/mathieu-rodriguez-crouzille-b69b1b297",
     // Laisser vide ("") pour masquer le bouton. Ajouter un CV anglais : renseigner cv.en.
-    cv: { fr: "documents/CV-Mathieu-Rodriguez-Crouzille.pdf", en: "documents/CV-Mathieu-Rodriguez-Crouzille.pdf" },
-    cvLabel: { fr: "Télécharger le CV", en: "Download CV (French)" }
+    cv: { fr: "documents/CV-Mathieu-Rodriguez-Crouzille.pdf", en: "documents/CV-Mathieu-Rodriguez-Crouzille-EN.pdf" },
+    cvLabel: { fr: "Télécharger le CV", en: "Download CV" }
   },
 
   about: {

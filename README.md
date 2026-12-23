@@ -32,13 +32,13 @@ title: { fr: "Analyste financier", en: "Financial Analyst" }
 
 ## Liens directs par langue
 
-- Version française : `https://mathieurodriguezcrouzille.github.io/?lang=fr`
-- Version anglaise : `https://mathieurodriguezcrouzille.github.io/?lang=en`
+- Version française : `https://mathieurodriguezcrouzille.fr/?lang=fr`
+- Version anglaise : `https://mathieurodriguezcrouzille.fr/?lang=en`
 
 Sans paramètre, le site suit la langue du navigateur puis garde en mémoire le dernier choix du visiteur.
 Liens de partage utiles :
-- section mémoire : `https://mathieurodriguezcrouzille.github.io/#memoire`
-- PDF du mémoire : `https://mathieurodriguezcrouzille.github.io/documents/memoire-etat-economie-francaise.pdf`
+- section mémoire : `https://mathieurodriguezcrouzille.fr/#memoire`
+- PDF du mémoire : `https://mathieurodriguezcrouzille.fr/documents/memoire-etat-economie-francaise.pdf`
 
 ## Mettre à jour le CV
 
@@ -50,7 +50,7 @@ Dans la liste `involvement`, ajouter `past: true` à un engagement terminé : il
 
 ## Adresse du site
 
-`https://mathieurodriguezcrouzille.github.io` — en cas de changement d'adresse (nom de domaine), mettre à jour les balises `canonical`, `hreflang` et `og:` en tête de `index.html`.
+`https://mathieurodriguezcrouzille.fr` (nom de domaine relié à GitHub Pages). En cas de changement d'adresse, mettre à jour les balises `canonical`, `hreflang` et `og:` en tête de `index.html`.
 
 ## Mise en ligne gratuite (GitHub Pages)
 
